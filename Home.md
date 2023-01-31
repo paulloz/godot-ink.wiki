@@ -9,7 +9,7 @@ couple of examples directly in the repository [here](../tree/main/examples).
 
 # ☄️ Installation
 
-Installing **GodotInk** in your project is a four steps process.
+Installing **GodotInk** in your project is a four step process.
 
 1. [Download](../archive/refs/heads/godot-v4.zip) and extract the code at the
    root of your project. You should see a new `addons/GodotInk/` folder in your
@@ -76,7 +76,8 @@ public partial class QuickStartGuide : VBoxContainer
 ```
 
 Go back to Godot, and click the **Build** button. A `Story` property is now
-visible in the inspector when you select the root node of the scene. Click the selection box, scroll all the way down to **Load**, and select the `.ink` story
+visible in the inspector when you select the root node of the scene. Click the
+selection box, scroll all the way down to **Load**, and select the `.ink` story
 you imported earlier.
 
 In the code, the `story` field is your handle on the content of this `.ink`
@@ -112,7 +113,7 @@ AddChild(content);
 ```
 
 If you launch the game now, you'll see all the content prior to the
-first set of choice displayed on screen. Now to add the choices, the
+first set of choices displayed on screen. Now to add the choices, the
 `story.CurrentChoices` property accesses a `List<InkChoice>` containing all the
 information you need. Do pretty much the same thing as before, only in a loop,
 and with `Button` nodes instead of `Label`. 
@@ -148,9 +149,9 @@ private void ContinueStory()
 ✋ **Don't forget to add a call to `ContinueStory()` in the `_Ready()` method.**
 
 The last (well, next to last 👀) thing to do is to make something happen when
-the player clicks the buttons: choose that option and continue the story
-forward. Add this inside the `foreach` block, between the button creation and
-its addition to the `SceneTree`:
+the player clicks the buttons: choose that option and move the story forward.
+Add this inside the `foreach` block, between the button creation and its
+addition to the `SceneTree`:
 
 ```cs
 button.Pressed += delegate
@@ -165,7 +166,7 @@ index, and move the story along"_.
 
 Again, feel free to run the project at any time to check how things are going.
 If you pay attention, we never clean the old text and choices we add along the
-way. And it will quickly become annoying. You can do it at the very beginning
+way, and it will quickly become annoying. You can do it at the very beginning
 of the `ContinueStory()` method.
 
 ```cs
@@ -184,8 +185,8 @@ access to all the features (almost, this version is still a work in progress)
 of the ink runtime: variables, functions, observers, flows, etc.
 
 But all of this is out of scope for this guide. You can find the full script at
-the [bottom of the page](#quickstartguidecs) if need be. The API is (or will be) described and
-explained in depth in other documentation pages.
+the [bottom of the page](#quickstartguidecs) if need be. The API is (or will
+be) described and explained in depth in other documentation pages.
 
 For suggestions, bug reports and feedback, do not hesitate to use the
 [issue tracker](../issues). You can also find me on social media (links are on
