@@ -7,12 +7,17 @@ Due to [limitations](https://github.com/godotengine/godot/issues/67167)
 with read-only properties, part of the API can seem unreachable. That's why
 **GodotInk** provides fallback methods for all its read-only properties.
 
-| Property name    | Method name           | Return type                          |
-| ---------------- | --------------------- | ------------------------------------ |
-| `CanContinue`    | `GetCanContinue()`    | `bool`                               |
-| `CurrentChoices` | `GetCurrentChoices()` | `Godot.Collections.Array<InkChoice>` |
-| `CurrentTags`    | `GetCurrentTags()`    | `Godot.Collections.Array<string>`    |
-| `CurrentText`    | `GetCurrentText()`    | `string`                             |
+| Class name  | Property name        | Method name               | Return type                          |
+| ----------- | -------------------- | ------------------------- | ------------------------------------ |
+| `InkStory`  | `CanContinue`        | `GetCanContinue()`        | `bool`                               |
+|             | `CurrentChoices`     | `GetCurrentChoices()`     | `Godot.Collections.Array<InkChoice>` |
+|             | `CurrentTags`        | `GetCurrentTags()`        | `Godot.Collections.Array<string>`    |
+|             | `CurrentText`        | `GetCurrentText()`        | `string`                             |
+| `InkChoice` | `Text`               | `GetText()`               | `string`                             |
+|             | `PathStringOnChoice` | `GetPathStringOnChoice()` | `string`                             |
+|             | `SourcePath`         | `GetSourcePath()`         | `string`                             |
+|             | `Index`              | `GetIndex()`              | `int`                                |
+|             | `Tags`               | `GetTags()`               | `Godot.Collections.Array<string>`    |
 
 # Callables
 
