@@ -11,7 +11,7 @@ couple of examples directly in the repository [here](../tree/main/examples).
 
 Installing **GodotInk** in your project is a four step process.
 
-1. [Download](../archive/refs/heads/godot-v4.zip) and extract the code at the
+1. [Download](../archive/refs/heads/main.zip) and extract the code at the
    root of your project. You should see a new `addons/GodotInk/` folder in your
    project's directory.
 
