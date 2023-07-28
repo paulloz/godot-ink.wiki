@@ -9,6 +9,9 @@ couple of examples directly in the repository [here](../tree/main/examples).
 
 # ☄️ Installation
 
+The following instructions assume that you have a working Godot and .NET installation.
+If not, please refer to the official [engine documentation](https://docs.godotengine.org/).  
+
 Installing **GodotInk** in your project is a four step process.
 
 1. [Download](../archive/refs/heads/main.zip) and extract the code at the
